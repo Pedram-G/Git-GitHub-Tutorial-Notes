@@ -1,0 +1,11 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run example assertions
+        run: bash tests/test_examples.sh
+      - name: Run narrated examples
+        run: bash examples/run_examples.sh
