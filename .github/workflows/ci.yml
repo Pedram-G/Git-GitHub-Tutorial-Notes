@@ -9,3 +9,7 @@ jobs:
         run: bash tests/test_examples.sh
       - name: Run narrated examples
         run: bash examples/run_examples.sh
+      - name: Disaster-recovery assertions
+        run: bash tests/test_disaster_recovery.sh
+      - name: Exercises demo
+        run: bash exercises/interactive.sh --demo
