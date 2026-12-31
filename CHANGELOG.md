@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0 — 2026-12-31
+
+- Added advanced GitHub section (PR review, Actions, Projects, releases,
+  branch protection, Dependabot).
+- Added disaster-recovery guide with tested scenarios (wrong branch,
+  soft reset, revert, deleted-branch and detached-HEAD recovery,
+  `--force-with-lease`).
+- Added mental-model diagram (`figures/mental-model.svg`).
+- Added interactive exercises (`exercises/interactive.sh`).
+- Removed `.obsidian/` vault config from the tree (kept in history).
+
 ## 1.0.0 — 2026-12-31
 
 - Reorganised the single 673-line 2023 note into topic files under
