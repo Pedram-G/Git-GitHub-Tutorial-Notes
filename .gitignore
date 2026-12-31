@@ -1,7 +1,5 @@
-# Obsidian vault state (personal, changes constantly)
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache/
+# Obsidian vault (personal editor config)
+.obsidian/
 
 # OS noise
 .DS_Store

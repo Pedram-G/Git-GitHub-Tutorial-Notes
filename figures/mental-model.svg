@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" font-family="sans-serif">
+<rect width="920" height="220" fill="#fffdf7"/>
+<g font-size="16" text-anchor="middle">
+<rect x="20" y="70" width="180" height="80" rx="10" fill="#fde68a"/><text x="110" y="105">Working tree</text><text x="110" y="130" font-size="12">files you edit</text>
+<rect x="260" y="70" width="180" height="80" rx="10" fill="#fca5a5"/><text x="350" y="105">Staging area</text><text x="350" y="130" font-size="12">next commit snapshot</text>
+<rect x="500" y="70" width="180" height="80" rx="10" fill="#93c5fd"/><text x="590" y="105">Local repository</text><text x="590" y="130" font-size="12">commits (.git)</text>
+<rect x="740" y="70" width="160" height="80" rx="10" fill="#86efac"/><text x="820" y="105">Remote</text><text x="820" y="130" font-size="12">GitHub</text>
+<g stroke="#333" fill="#333"><path d="M200 100 H255" marker-end="url(#a)"/><path d="M440 100 H495" marker-end="url(#a)"/><path d="M680 100 H735" marker-end="url(#a)"/>
+<path d="M735 135 H685" marker-end="url(#a)"/></g>
+<text x="228" y="90" font-size="12">add</text><text x="468" y="90" font-size="12">commit</text>
+<text x="708" y="90" font-size="12">push</text><text x="708" y="160" font-size="12">fetch/pull</text>
+<text x="460" y="35" font-size="20" font-weight="bold">Where a change lives in Git</text>
+</g><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z"/></marker></defs></svg>
